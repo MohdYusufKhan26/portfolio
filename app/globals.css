@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 246 248 252;
+  --fg: 15 23 42;
+  --card: 255 255 255;
+  --muted: 100 116 139;
+  --line: 226 232 240;
+}
+.dark {
+  --bg: 6 8 18;
+  --fg: 226 232 240;
+  --card: 14 19 36;
+  --muted: 148 163 184;
+  --line: 30 41 59;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-bg text-fg font-sans antialiased; }
+
+.glass { @apply border border-line bg-card/70 backdrop-blur-md; }
+.grad-text { @apply bg-gradient-to-r from-blue-500 via-violet-500 to-cyan-400 bg-clip-text text-transparent; }
+.btn { @apply inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-medium transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400; }
+.btn-primary { @apply btn bg-gradient-to-r from-blue-600 to-violet-600 text-white shadow-lg shadow-blue-600/20 hover:brightness-110; }
+.btn-ghost { @apply btn border border-line hover:bg-card; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
