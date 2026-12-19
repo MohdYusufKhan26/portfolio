@@ -8,8 +8,8 @@ const grotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-grotesk", 
 export const metadata: Metadata = {
   title: "Mohd Yusuf Khan",
   description:
-    "Portfolio of Mohd Yusuf Khan, a Database Support Engineer with 2 years of experience in MySQL and Microsoft SQL Server, SQL optimization, and QR-code-based tracking systems.",
-  keywords: ["Database Support Engineer", "SQL Developer", "MySQL", "SQL Server", "Query Optimization", "Noida"],
+    "Portfolio of Mohd Yusuf Khan, a Database  Engineer with 2 years of experience in MySQL and Microsoft SQL Server, SQL optimization, and QR-code-based tracking systems.",
+  keywords: ["Database  Engineer", "SQL Developer", "MySQL", "SQL Server", "Query Optimization", "Noida"],
   authors: [{ name: "Mohd Yusuf Khan" }],
   openGraph: {
     title: "Mohd Yusuf Khan | Database Support Engineer & SQL Developer",

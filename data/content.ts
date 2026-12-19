@@ -1,12 +1,12 @@
 export const profile = {
   name: "Mohd Yusuf Khan",
-  title: "Database Support Engineer | SQL Developer",
+  title: "Database Engineer | SQL Developer",
   /* location: "Noida, Uttar Pradesh, India", */
   email: "yusufkhan.engg@gmail.com",
   phone: "", // Optional: add your phone number here, e.g. "+91 XXXXX XXXXX". Hidden while empty.
-  linkedin: "https://linkedin.com/in/MohdYusufKhan",
+  linkedin: "https://www.linkedin.com/in/mohd-yusuf-khan-673b59225/",
   resume: "/resume.pdf",
-  typed: ["Database Support Engineer", "SQL Developer", "MySQL & SQL Server Specialist"],
+  typed: ["Database  Engineer", "SQL Developer", "MySQL & SQL Server Specialist"],
   intro:
     "I design, optimize, and support MySQL and Microsoft SQL Server databases for high-volume, QR-code-based transaction systems.",
   summary: [
@@ -55,17 +55,18 @@ export const experience = [
       "Maintain database backups and recovery plans.",
       "Coordinate with developers and system administrators to ensure database integrity, availability, and security.",
     ],
-    tech: ["MySQL", "SQLyog", "Excel", "Python"],
+    tech: ["MySQL", "SQLyog", "Excel", "Python", "API Testing"],
   },
   {
     company: "Code Eternity Pvt. Ltd.",
     role: "Associate Software Developer",
     period: "August 2024 – October 2025",
     points: [
-      "Built and maintained database logic for loyalty and track-and-trace applications serving Indian Oil and Balmer Lawrie.",
-      "Developed complex SQL queries using joins, temporary tables, UDFs, CTEs, and stored procedures.",
-      "Created database performance and uptime reports.",
-      "Developed test plans to validate application functionality.",
+      "Built and maintained database logic for Hospital Information Management System (HIMS) project",
+      "Developed stored procedures for patient registration, billing, and reports",
+      "Implemented billing logic for OPD/IPD/Lab modules",
+      "Generated daily & monthly revenue reports",
+      "Supported API testing by validating backend database data",
     ],
     tech: ["SQL Server", "MySQL", "Excel", "Python"],
   },
