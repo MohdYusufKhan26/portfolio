@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { Database, Server } from "lucide-react";
+import TechOrbit from "./TechOrbit";
 
 const lines = [
   ["text-violet-400", "WITH scans AS ("],
@@ -15,14 +16,15 @@ const lines = [
 
 export default function DbVisual() {
   return (
-    <div className="relative mx-auto w-full max-w-md" aria-hidden="true">
+    <div className="relative mx-auto w-full max-w-md py-12" aria-hidden="true">
+      <TechOrbit />
       <div className="absolute -inset-8 rounded-full bg-gradient-to-tr from-blue-600/25 via-violet-600/20 to-cyan-400/20 blur-3xl" />
-      <div className="glass relative rounded-2xl p-5 shadow-2xl">
+      <div className="glass relative z-10 rounded-2xl p-5 shadow-2xl">
         <div className="mb-4 flex items-center gap-1.5">
           <span className="h-2.5 w-2.5 rounded-full bg-red-400/80" />
           <span className="h-2.5 w-2.5 rounded-full bg-yellow-400/80" />
           <span className="h-2.5 w-2.5 rounded-full bg-green-400/80" />
-          <span className="ml-3 text-xs text-muted">Hello.sql</span>
+          <span className="ml-3 text-xs text-muted">query.sql (illustrative)</span>
         </div>
         <pre className="font-mono text-[13px] leading-6">
           {lines.map(([c, t], i) => (

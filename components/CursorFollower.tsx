@@ -43,9 +43,9 @@ export default function CursorFollower() {
       className="pointer-events-none fixed left-0 top-0 -z-10"
     >
       <motion.div
-        animate={{ scale: active ? 2.2 : 1.5, opacity: visible ? 1 : 0 }}
+        animate={{ scale: active ? 2.2 : 1, opacity: visible ? 1 : 0 }}
         transition={{ duration: 0.2 }}
-        className="-ml-1.5 -mt-1.5 h-3 w-3 rounded-full bg-violet-600 shadow-[0_0_14px_5px_rgba(124,58,237,0.45)] dark:bg-white dark:shadow-[0_0_14px_5px_rgba(255,255,255,0.55)]"
+        className="-ml-1.5 -mt-1.5 h-3 w-3 rounded-full bg-violet-600 shadow-[0_0_10px_2px_rgba(124,58,237,0.3)] dark:bg-white dark:shadow-[0_0_10px_2px_rgba(255,255,255,0.35)]"
       />
     </motion.div>
   );

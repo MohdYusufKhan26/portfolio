@@ -78,7 +78,7 @@ export default function Contact() {
           )}
           <li className="flex items-center gap-3"><Linkedin className="h-5 w-5 text-blue-400" />
             <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="hover:underline">LinkedIn profile</a></li>
-          
+         
         </ul>
 
         <form onSubmit={onSubmit} noValidate className="glass space-y-4 rounded-2xl p-6">

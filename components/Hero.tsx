@@ -30,21 +30,29 @@ function useTyping(words: string[]) {
 export default function Hero() {
   const typed = useTyping(profile.typed);
   return (
-    <section id="home" className="mx-auto grid min-h-screen max-w-6xl items-center gap-12 px-5 pb-16 pt-28 md:grid-cols-2">
-      <div>
-        <h1 className="font-display text-5xl font-bold leading-[1.05] tracking-tight md:text-6xl">
-          Hi, I&apos;m <span className="grad-text">Mohd Yusuf Khan.</span>
-        </h1>
-        <p className="mt-5 h-8 font-display text-xl text-muted" aria-label={profile.title}>
-          {typed}<span className="ml-0.5 inline-block w-px animate-pulse bg-cyan-400">&nbsp;</span>
-        </p>
-        <p className="mt-6 max-w-md text-muted">{profile.intro}</p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <a href="#projects" className="btn-primary"><ArrowDown className="h-4 w-4" /> Explore My Work</a>
-          <a href="#contact" className="btn-ghost"><Mail className="h-4 w-4" /> Contact Me</a>
+    // The clip happens on this full-width wrapper (the screen edge), so the soft glow
+    // behind the visual never gets cut off with a visible vertical edge.
+    <div className="overflow-x-clip">
+      <section
+        id="home"
+        className="mx-auto grid min-h-screen max-w-6xl items-center gap-12 px-5 pb-20 pt-24 md:grid-cols-2"
+      >
+        <div>
+          <p className="mb-4 text-sm text-muted">{profile.location}</p>
+          <h1 className="font-display text-5xl font-bold leading-[1.05] tracking-tight md:text-6xl">
+            Hi, I&apos;m <span className="grad-text">Mohd Yusuf Khan.</span>
+          </h1>
+          <p className="mt-5 h-8 font-display text-xl text-muted" aria-label={profile.title}>
+            {typed}<span className="ml-0.5 inline-block w-px animate-pulse bg-cyan-400">&nbsp;</span>
+          </p>
+          <p className="mt-6 max-w-md text-muted">{profile.intro}</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a href="#projects" className="btn-primary"><ArrowDown className="h-4 w-4" /> Explore My Work</a>
+            <a href="#contact" className="btn-ghost"><Mail className="h-4 w-4" /> Contact Me</a>
+          </div>
         </div>
-      </div>
-      <DbVisual />
-    </section>
+        <DbVisual />
+      </section>
+    </div>
   );
 }
