@@ -38,7 +38,7 @@ export default function Hero() {
         className="mx-auto grid min-h-screen max-w-6xl items-center gap-12 px-5 pb-20 pt-24 md:grid-cols-2"
       >
         <div>
-          <p className="mb-4 text-sm text-muted">{profile.location}</p>
+          
           <h1 className="font-display text-5xl font-bold leading-[1.05] tracking-tight md:text-6xl">
             Hi, I&apos;m <span className="grad-text">Mohd Yusuf Khan.</span>
           </h1>
